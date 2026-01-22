@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Dancing Script', cursive;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), 
+                url(https://images.unsplash.com/photo-1550778323-71868c7dea39?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D) no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-y: auto;
+    padding-bottom: 20px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: linear-gradient(to right, #FF1493, #800040); 
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.navbar .logo {
+    width: 80px;
+    height: auto;
+    cursor: pointer;
+}
+
+.navbar .library-title {
+    font-family: 'Pacifico', cursive;
+    color: #ebdee5;
+    text-decoration: none;
+    font-size: 28px;
+    margin-left: 10px;
+}
+
+.navbar .library-title:hover {
+    color: #6e0c3d;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    margin-left: auto;
+}
+
+.navbar ul li {
+    margin: 0 20px;
+}
+
+.navbar ul li a {
+    color: #ff69b4;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.navbar ul li a:hover {
+    color: #eda02d;
+}
+
+main {
+    width: 90%;
+    max-width: 800px;
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 8px;
+    margin-bottom: 8px;
+    color: #ff69b4;
+    font-size: 50px;
+    font-family: 'Dancing Script', cursive;
+    font-weight: bold;
+}
+
+.email-info, .form-info, .social-media, .faq {
+    margin-top: 8px;
+    margin-bottom: 30px;
+}
+
+h3 {
+    color: #ff69b4;
+    font-size: 24px;
+    margin-bottom: 8px;
+    font-family: 'Dancing Script', cursive;
+    font-weight: bold;
+}
+
+p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.form-info label {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 5px;
+    display: block;
+    text-align: left;
+}
+
+.form-info input[type="text"],
+.form-info input[type="email"],
+.form-info textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.form-info textarea {
+    resize: vertical;
+}
+
+.submit-button {
+    text-align: center;
+}
+
+.submit-button .submit {
+    background-color: #ff1493;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-button .submit:hover {
+    opacity: 0.8;
+    background-color: #ff1493;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-icons a {
+    margin: 0 10px;
+}
+
+.social-icons img {
+    width: 60px;
+    height: auto;
+}

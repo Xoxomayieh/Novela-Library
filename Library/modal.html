@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <title>Novela Library Login</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: #f4f4f9;
+            background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)),
+                url('https://images.unsplash.com/photo-1550778323-71868c7dea39?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+            background-position: center;
+            background-size: cover;
+        }
+
+        .container {
+            background: linear-gradient(to left, #f5b4d6, #f9daea);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .container h1 {
+            font-family: 'Dancing Script', cursive;
+            margin-bottom: 20px;
+            color: #a51c30;
+            font-size: 38px;
+            font-weight: bold;
+        }
+
+        .container input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            font-size: 16px;
+        }
+
+        .container .btn {
+            padding: 10px 20px;
+            border: 0;
+            outline: none;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 10px;
+            color: #ffffff;
+            background-color: #a51c30;
+            margin-top: 20px;
+            width: 45%;
+            margin-right: 5%;
+        }
+
+        .container .btn.signup {
+            background-color: #555555;
+        }
+
+        .container .btn:last-child {
+            margin-right: 0;
+        }
+
+        .popup {
+            width: 400px;
+            background-color: #ffffff;
+            border-radius: 15px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.1);
+            text-align: center;
+            padding: 30px;
+            color: #333333;
+            visibility: hidden;
+            transition: transform 0.4s, top 0.8s;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .popup img {
+            width: 50px;
+            margin-top: -50px;
+            border-radius: 50%;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .popup h2 {
+            font-size: 24px;
+            font-weight: 600;
+            margin: 20px 0 10px;
+            font-style: italic;
+            color: #a51c30;
+        }
+
+        .popup p {
+            margin-bottom: 20px;
+        }
+
+        .popup button {
+            width: 60%;
+            padding: 12px 0;
+            background: #a51c30;
+            color: #ffffff;
+            border: 0;
+            outline: none;
+            font-size: 18px;
+            border-radius: 15px;
+            cursor: pointer;
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .open-popup {
+            visibility: visible;
+            top: 50%;
+            transform: translate(-50%, -50%) scale(1);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Novela Library Login</h1>
+        <input type="text" placeholder="Enter Username" id="username" name="username" required>
+        <input type="password" placeholder="Enter Password" id="password" name="password" required>
+        <div>
+            <button type="button" class="btn" onclick="authenticateUser()">Log-In</button>
+            <button type="button" class="btn signup" onclick="showSignUp()">Sign-Up</button>
+        </div>
+    </div>
+    <div class="popup" id="popup">
+        <img src="https://image.similarpng.com/very-thumbnail/2021/05/Blue-check-mark-icon-design-on-transparent-background-PNG.png" alt="Success">
+        <h2>Thank you <span id="submituser"></span>, for visiting this site!!!</h2>
+        <p>Your personal info is ready for compromise.</p>
+        <button type="button" onclick="closepopup()">OK</button>
+    </div>
+
+    <script>
+        let popup = document.getElementById("popup");
+
+        // array sa pass and user
+        let users = ["Hana", "Mayie", "Kiyah", "Danlag", "Sir"];
+        let passwords = ["pass1", "pass2", "pass3", "pass4", "pass5"];
+
+        function authenticateUser() {
+            let submituser = document.getElementById("username").value;
+            let submitpass = document.getElementById("password").value;
+
+            if (users.includes(submituser) && passwords[users.indexOf(submituser)] === submitpass) {
+                document.getElementById("submituser").innerText = submituser;
+                popup.classList.add("open-popup"); 
+                localStorage.setItem('username', submituser);
+            } else {
+                alert("WRONG PASSWORD PLS. TRY AGAIN!!");
+            }
+        }
+
+        function showSignUp() {
+            let username = prompt("Enter a new username:");
+            let password = prompt("Enter a new password:");
+
+            if (username && password) {
+                if (!users.includes(username)) {
+                    users.push(username);
+                    passwords.push(password);
+                    alert("Sign-up successful! You can now log in.");
+                } else {
+                    alert("Username already exists. Please choose another.");
+                }
+            } else {
+                alert("Username and password cannot be empty.");
+            }
+        }
+
+        function closepopup() {
+            popup.classList.remove("open-popup");
+            window.location.href = "CrudTable.html";
+        }
+    </script>
+</body>
+
+</html>

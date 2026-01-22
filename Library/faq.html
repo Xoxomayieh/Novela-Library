@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ</title>
+    <link rel="stylesheet" href="hanastyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Dancing Script', cursive;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 100%;
+            height: 100vh;
+            background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), url(https://images.unsplash.com/photo-1550778323-71868c7dea39?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            width: 100%;
+            background: linear-gradient(to right, #FF1493, #800040); 
+            position: absolute;
+            top: 0;
+        }
+
+        .navbar .library-title {
+            font-family: 'Pacifico', cursive;
+            color: #ebdee5;
+            text-decoration: none;
+            font-size: 28px;
+        }
+
+        .navbar .library-title:hover {
+            color: #6e0c3d;
+        }
+
+        .logo {
+            width: 80px;
+            height: auto;
+            cursor: pointer;
+        }
+
+        .library-title {
+            font-size: 24px;
+            color: #ffe6f9;
+            margin-left: 10px;
+            text-transform: uppercase;
+            text-decoration: none;
+        }
+
+        .library-title:hover {
+            color: #a36b33;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            margin-left: auto;
+        }
+
+        .navbar ul li {
+            margin: 0 20px;
+        }
+
+        .navbar ul li a {
+            color: #ff69b4;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .navbar ul li a:hover {
+            color: #eda02d;
+        }
+
+        .content {
+            width: 100%;
+            max-width: 800px;
+            margin: auto;
+            color: #333; 
+            text-align: center;
+        }
+
+        .content h1 {
+            font-size: 40px;
+            margin-top: 230px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .content p {
+            margin: 20px auto;
+            font-size: 18px; 
+            font-weight: 300;
+            line-height: 30px; 
+        }
+
+        .faq {
+            margin: 20px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .faq h2 {
+            font-family: 'Pacifico', cursive;
+            margin-top: 20px;
+            font-size: 24px;
+            color: #FF1493;
+            text-align: center;
+        }
+
+        .faq p {
+            margin: 10px 0;
+            font-size: 18px;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .faq a {
+            color: #ff1493;
+            text-decoration: underline;
+        }
+
+        .faq a:hover {
+            color: rgba(236, 9, 172, 0.803);
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="navbar">
+        <img src="https://img.freepik.com/premium-vector/ancient-book-logo_960911-1925.jpg?w=740" class="logo">
+        <a href="home.html" class="library-title">NOVELA LIBRARY</a>
+        <ul>
+            <li><a href="home.html" class="active">HOME</a></li>
+            <li><a href="books.html" class="active">BOOKS</a></li>
+            <li><a href="about.html" class="active">ABOUT</a></li>
+            <li><a href="modal.html" class="active">PORTAL</a></li>
+            <li><a href="contact.html" class="active">CONTACT</a></li>
+        </ul>
+    </div>
+    <div class="content">
+        <h1>FREQUENTLY ASKED QUESTIONS (FAQ)</h1>
+        <div class="faq">
+            <h2>What is Novela Library?</h2>
+            <p>Novela Library is a digital library offering a vast collection of books and resources for readers of all ages and interests.</p>
+
+            <h2>How do I become a member?</h2>
+            <p>To become a member, simply visit our <a href="Sign-Up.html" target="_blank">portal page</a> and fill out the registration form. Membership is free and grants you access to exclusive content and features.
+            <h2>Can I borrow physical books?</h2>
+            <p>Currently, Novela Library focuses on digital books and resources. However, we are exploring options to include physical book lending in the future.</p>
+
+            <h2>How can I contact customer support?</h2>
+            <p>If you need assistance, you can reach our customer support team through the <a href="contact.html" target="_blank">contact page</a> or email us directly at <a href="mailto:Novelalibrary@gmail.com">Novelalibrary@gmail.com</a></p>
+        </div>
+    </div>
+</div>
+</body>
+</html>

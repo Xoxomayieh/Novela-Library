@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+    background-image: url(https://images.unsplash.com/photo-1550778323-71868c7dea39?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D); 
+    background-size: cover;
+
+}
+
+html, body {
+    height: 100%;
+}
+
+.container2 {
+    overflow: hidden; 
+    width: 730px;
+    height: 480px;
+    background-color: blanchedalmond;
+    border-radius: 10px;
+    
+}
+
+.topnav {
+    display: flex;
+}
+
+ .btnclr {
+    background-color: blanchedalmond;
+    color: #614f4f;
+    transition: background-color 0.5s ease-in;
+    text-align: center;
+    padding: 14px 24px;
+    text-decoration: none;
+    border: none;
+    font-size: 17px;
+    font-family: Impact;
+    width: 100%;
+
+}
+
+.topnav button:hover {
+    background-color: #f7c8ee;
+    color: rgb(223, 62, 62);
+}
+
+.colorbutton {
+  background-color: #dfd9ef;
+  transition: background-color 0.4s;
+  color:rgb(207, 76, 109);
+}
+
+.container1{
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+margin-top: 3em;
+}
+.harvlogo{
+width: 380px;
+height: auto;
+border-radius: 50px;
+overflow: hidden;
+}
+
+.studcont {
+    display: none;
+    margin-left: 57px;
+}
+.uptcont {
+    display: none;
+    margin-left: 58px;
+    
+}
+.delcont {
+    display: none;
+    margin-top: 20px;
+    margin-left: 65px;
+}
+
+.popup {
+    width: 400px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.1);
+    text-align: center;
+    padding: 30px;
+    color: #333333; 
+    visibility: hidden;
+    transition: transform 0.9s, top 0.9s;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+.popup h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 20px 0 10px;
+    font-style: italic;
+    color: #e34655; 
+}
+.open-popup {
+    visibility: visible;
+    top: 50%;
+    transform: translate(-50%, -50%) scale(1);
+}
+.headerflex{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 70px;
+    gap:35px;
+    align-items: center;
+    
+}
+.header{
+    background-color:blanchedalmond;
+    text-align: center;
+    width: 80%;
+    border-radius: 30px;
+    border: solid 1px rgb(227, 185, 185);
+    
+}
+.header h2{
+    padding: 10px;
+    font-family:monospace;
+    color: #614f4f;
+    font-size: 20px;
+}

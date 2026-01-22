@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleform.css">
+</head>
+<body>
+<div><a style="background-color: rgb(231, 208, 208);color: black; text-decoration:none;" href="index.html">BACK</a></div>
+<div class="container1">
+    <div class="headerflex">
+    <div class="header">
+        <h2>Current User: <span id="headeruser"></span></h2>
+    </div>
+  <div class="harvlogo">
+    <div class="popup" id="popup">
+        <h2> Welcome <span id="userpopup"></span>, you are now signed in! </h2>
+        <p>Your personal info is ready for exploit.</p>
+        <button type="button" onclick="closepopup()">OK</button>
+    </div>
+     <img style="width: 100%;" src="https://img.freepik.com/premium-vector/ancient-book-logo_960911-1925.jpg?w=740">
+  </div>
+</div>
+    <div class="container2" id="contclr">
+     
+     <div class="topnav">
+            <button class="btnclr" id="studentclr" onclick="showclick('student')">Student Entry</button>
+            <button class="btnclr" id="updateclr" onclick="showclick('update')">Update</button>
+            <button class="btnclr" id="deleteclr" onclick="showclick('delete')">Delete</button>
+     </div>
+
+     <div class="studcont" id="studentContent">
+        <div>
+            <table>
+                   <h1>Student Entry</h1>
+                   <form id="studentForm" onsubmit="submitTable(event)">
+                       <tr>
+                           <td><label>Student:</label></td>
+                           <td><input type="text" id="student" placeholder="Enter name" required></td>
+                           <td align="center">Subjects Enrolled</td>
+                           <td align="center">Units enrolled</td>
+                       </tr>
+                   
+                       <tr>
+                           <td><label>Email:</label></td>
+                           <td><input type="text" id="email" placeholder="Enter Email"></td>
+                           <td><input type="text" id="subject1" placeholder="Subject 1"></td>
+                           <td><input type="number" id="unit1" placeholder="Unit"></td>
+                       </tr>
+                       <tr>
+                           <td><label for="Address">Address:</label></td>
+                           <td><input type="text" id="address" placeholder="Enter Address"></td>
+                           <td><input type="text" id="subject2" placeholder="Subject 2"></td>
+                           <td><input type="number" id="unit2" placeholder="Unit"></td>
+                       </tr>
+                       <tr>
+                           <td><label for="Mobile">Mobile #:</label></td>
+                           <td><input type="number" id="mobile" placeholder="Enter Mobile"></td>
+                           <td><input type="text" id="subject3" placeholder="Subject 3"></td>
+                           <td><input type="number" id="unit3" placeholder="Unit"></td>
+                       </tr>
+                       <tr>
+                           <td colspan="2" style="text-align: center;">Total Units</td>
+                           <td>=========></td>
+                           <td style="border: 2px solid black;"><label id="totalUnitCell">0</label></td>
+                       </tr>
+                       <tr>
+                           <td colspan="4" align="center"><button type="submit">Submit</button></td>
+                       </tr>
+                   </form>
+            </table>
+           </div>    
+                <div>
+                    <table style="background-color: bisque;" id="table" border="1">
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Subject 1</th>
+                        <th>Subject 2</th>
+                        <th>Subject 3</th>
+                        <th>Unit 1</th>
+                        <th>Unit 2</th>
+                        <th>Unit 3</th>
+                     <th>Total Units</th>
+                   </table>
+                </div>
+     </div>
+
+     <div class="uptcont" id="updateContent">
+        <div>
+        <table>
+            <h1>Update Entry</h1>
+            <form id="updateForm" onsubmit="updateTableRow(event)">
+                <tr>
+                    <td><label>Student:</label></td>
+                    <td><input type="text" id="student_update" placeholder="Enter Name"></td>
+                    <td>Unit 1:</td><td><input type="number" id="update_unit1" placeholder="Unit"></td>
+                <tr>
+                    <td><label>Email:</label></td>
+                    <td><input type="text" id="email_update" placeholder="Enter Email"></td>
+                    <td>Unit 2:</td><td><input type="number" id="update_unit2" placeholder="Unit"></td>
+                </tr>
+                <tr>
+                    <td><label>Subject1:</label></td>
+                    <td><input type="text" id="subject1_update" placeholder="Enter Subject1"></td>
+                    <td>Unit 3:</td><td><input type="number" id="update_unit3" placeholder="Unit"></td>
+                </tr>
+                <tr>
+                    <td><label>Subject2:</label></td>
+                    <td><input type="text" id="subject2_update" placeholder="Enter Subject2"></td>
+                </tr>
+                <tr>
+                    <td><label>Subject3:</label></td>
+                    <td><input type="text" id="subject3_update" placeholder="Enter Subject3"></td>
+                </tr>
+                <tr>
+                    <td colspan="4" align="center"><button type="submit">Update</button></td>
+                </tr>
+            </form>
+        </table>
+        </div>
+        <div>
+            <table style="background-color: bisque;" id="updateTable" border="1">
+                <th>Name</th>
+                <th>Email</th>
+                <th>Subject 1</th>
+                <th>Subject 2</th>
+                <th>Subject 3</th>
+                <th>Unit 1</th>
+                <th>Unit 2</th>
+                <th>Unit 3</th>
+             <th>Total Units</th>
+           </table>
+        </div>
+       </div>
+
+     <div class="delcont" id="deleteContent">
+        <div>
+            <h1>Delete Entry</h1>
+            <table style="background-color: bisque;" id="deleteTable" border="">
+                <th>Name</th>
+                <th>Email</th>
+                <th>Subject 1</th>
+                <th>Subject 2</th>
+                <th>Subject 3</th>
+                <th>Unit 1</th>
+                <th>Unit 2</th>
+                <th>Unit 3</th>
+                <th>Total Units</th>
+           </table>
+        </div>
+    </div>
+</div>
+
+<script>
+
+    function showclick(button) {
+    // Hide all content divs
+    document.getElementById('studentContent').style.display = 'none';
+    document.getElementById('updateContent').style.display = 'none';
+    document.getElementById('deleteContent').style.display = 'none';
+
+    // Show the selected content div
+    document.getElementById(button + 'Content').style.display = 'block';
+
+        //forda color nasad ta 
+        document.getElementById('studentclr').classList.remove('colorbutton');
+        document.getElementById('updateclr').classList.remove('colorbutton');
+        document.getElementById('deleteclr').classList.remove('colorbutton');
+        //selector na knsay mu add sa class sa color
+        document.getElementById(button + 'clr').classList.add('colorbutton');
+        document.getElementById('contclr').classList.add('colorbutton');
+        selectedRowToInput();
+    }
+    
+    var rIndex, 
+    table = document.getElementById("table");
+    function submitTable(event) {
+        event.preventDefault();
+            alert("Form submitted");
+
+            // calc nas total units
+            var totalUnit = parseInt(document.getElementById("unit1").value || 0) +
+                              parseInt(document.getElementById("unit2").value || 0) +
+                              parseInt(document.getElementById("unit3").value || 0);
+
+            //display na syas particular na cell
+            document.getElementById("totalUnitCell").innerHTML = totalUnit;
+
+            // table nani sya
+            var newRow = table.insertRow(table.length),
+                cell1 = newRow.insertCell(0)
+                cell2 = newRow.insertCell(1),
+                cell3 = newRow.insertCell(2),
+                cell4 = newRow.insertCell(3),
+                cell5 = newRow.insertCell(4),
+                cell6 = newRow.insertCell(5),
+                cell7 = newRow.insertCell(6),
+                cell8 = newRow.insertCell(7),
+                cell9 = newRow.insertCell(8),
+               
+                name = document.getElementById("student").value,
+                email = document.getElementById("email").value,
+                subject1 = document.getElementById("subject1").value,
+                subject2 = document.getElementById("subject2").value,
+                subject3 = document.getElementById("subject3").value,
+                unit1 = document.getElementById("unit1").value,
+                unit2 = document.getElementById("unit2").value,
+                unit3 = document.getElementById("unit3").value;
+
+            cell1.innerHTML = name;
+            cell2.innerHTML = email;
+            cell3.innerHTML = subject1;
+            cell4.innerHTML = subject2;
+            cell5.innerHTML = subject3;
+            cell6.innerHTML = unit1;
+            cell7.innerHTML = unit2;
+            cell8.innerHTML = unit3;
+            cell9.innerHTML = totalUnit;
+
+            document.getElementById("student").value="";
+            document.getElementById("email").value="";
+            document.getElementById("address").value="";
+            document.getElementById("subject1").value="";
+            document.getElementById("subject2").value="";
+            document.getElementById("subject3").value="";
+            document.getElementById("unit1").value = "";
+            document.getElementById("unit2").value = "";
+            document.getElementById("unit3").value = "";
+
+            updateTable();
+        
+    }
+
+function updateTableRow(event) {
+    event.preventDefault();
+    // gesulod natug variables ang mga ge input natos value sa update na input g ka ba
+    var updatedName = document.getElementById("student_update").value;
+    var updatedEmail = document.getElementById("email_update").value;
+    var updatedSubject1 = document.getElementById("subject1_update").value;
+    var updatedSubject2 = document.getElementById("subject2_update").value;
+    var updatedSubject3 = document.getElementById("subject3_update").value;
+    var updatedUnit1= document.getElementById("update_unit1").value;
+    var updatedUnit2 = document.getElementById("update_unit2").value;
+    var updatedUnit3 = document.getElementById("update_unit3").value;
+
+    // kani sya gekuha ang updated value sa total unit gesulod variable nyate
+    var updatedtotalUnit = parseInt(document.getElementById("update_unit1").value || 0) +
+            parseInt(document.getElementById("update_unit2").value || 0) +
+            parseInt(document.getElementById("update_unit3").value || 0);
+
+    // update ma sya sa row sa student entry nga content
+    //naa syay condition para di ma update if walay ge select na row sa table
+    var studentTable = document.getElementById("table");
+    if (rIndex !== undefined && rIndex < studentTable.rows.length) {
+        studentTable.rows[rIndex].cells[0].innerHTML = updatedName;
+        studentTable.rows[rIndex].cells[1].innerHTML = updatedEmail;
+        studentTable.rows[rIndex].cells[2].innerHTML = updatedSubject1;
+        studentTable.rows[rIndex].cells[3].innerHTML = updatedSubject2;
+        studentTable.rows[rIndex].cells[4].innerHTML = updatedSubject3;
+        studentTable.rows[rIndex].cells[5].innerHTML = updatedUnit1
+        studentTable.rows[rIndex].cells[6].innerHTML = updatedUnit2
+        studentTable.rows[rIndex].cells[7].innerHTML = updatedUnit3
+        studentTable.rows[rIndex].cells[8].innerHTML = updatedtotalUnit;
+        // clear ang cell
+        document.getElementById("student_update").value = "";
+        document.getElementById("email_update").value = "";
+        document.getElementById("subject1_update").value = "";
+        document.getElementById("subject2_update").value = "";
+        document.getElementById("subject3_update").value = "";
+        document.getElementById("update_unit1").value = "";
+        document.getElementById("update_unit2").value = "";
+        document.getElementById("update_unit3").value = "";
+        updateTable();
+    } else {
+        alert("Please select a row to update.");
+    }
+}
+ 
+function updateTable() {
+    var updateTable = document.getElementById("updateTable");
+    var studentTable = document.getElementById("table");
+    var deleteTable = document.getElementById("deleteTable");
+
+    // ge clear ang mga existing nga rows
+    updateTable.innerHTML = "";
+    deleteTable.innerHTML = "";
+
+    //ge clone ang header row sa student table para sa update and delete
+    if (updateTable.rows.length === 0) {
+        var headerClone = studentTable.rows[0].cloneNode(true);
+        updateTable.appendChild(headerClone);
+        deleteTable.appendChild(headerClone.cloneNode(true));
+    }
+
+    // clone ang rows sa stud table para ma transfer sa update {DELVE DEEPER PA ABOUT CLONE!!!YWA}
+    for (var i = 1; i < studentTable.rows.length; i++) {
+        var rowClone = studentTable.rows[i].cloneNode(true);
+        //rowClone.className = "cloned_row-update"; //(again css for clone sa update ni na table)
+        updateTable.appendChild(rowClone);
+        //remember to search more abt appendchild.
+        // clone ang row para sa delete table and delete button.
+        var deleteRowClone = rowClone.cloneNode(true);
+        var deleteButton = document.createElement("button");//himo sya element
+        //deleteButton.className = "delete-button"; //(css ni sya pede ka mag add)
+        deleteButton.textContent = "Terminate";
+        deleteButton.onclick = function () {
+            deleteTableRow(this); // refers sa button element nga nag trigger sa click event. search more on this
+        };
+        deleteRowClone.appendChild(document.createElement("td")).appendChild(deleteButton);//nag create syag element na td to insert the delete button sa cell
+        deleteTable.appendChild(deleteRowClone);
+
+        // very important for click event ni sya sa update in which kato imo ge select na row mu adtu sa input form sa update 6:56am
+        rowClone.onclick = function () {
+            rIndex = this.rowIndex;
+
+            // so ang data sa mga ge click nimo masud sa variable in which ang data sa each cell ge sud nya
+            var name = this.cells[0].innerHTML;
+            var email = this.cells[1].innerHTML;
+            var subject1 = this.cells[2].innerHTML;
+            var subject2 = this.cells[3].innerHTML;
+            var subject3 = this.cells[4].innerHTML;
+            var unit1 = this.cells[5].innerHTML;
+            var unit2 = this.cells[6].innerHTML;
+            var unit3 = this.cells[7].innerHTML;
+
+            // so ni equate na dayun ang variables (nga ga handle sa datas sa each cell) sa input form sa update so meaning mu show nas input imo ge pndut
+            document.getElementById("student_update").value = name;
+            document.getElementById("email_update").value = email;
+            document.getElementById("subject1_update").value = subject1;
+            document.getElementById("subject2_update").value = subject2;
+            document.getElementById("subject3_update").value = subject3;
+            document.getElementById("update_unit1").value = unit1;
+            document.getElementById("update_unit2").value = unit2;
+            document.getElementById("update_unit3").value = unit3;
+        };
+    }
+}
+
+function deleteTableRow(button) {
+    var deleteTable = document.getElementById("deleteTable");
+    var studentTable = document.getElementById("table");
+    var updateTable = document.getElementById("updateTable");
+
+    var rowIndex = button.parentNode.parentNode.rowIndex;
+
+    // nag terminate sa row sa delete table
+    deleteTable.deleteRow(rowIndex);
+    // nag delete sa row sa student ug update section cuz remember, ang studentTable na var kay ang sulod ana kay ang id sa ana na particular table
+    studentTable.deleteRow(rowIndex);
+    updateTable.deleteRow(rowIndex);
+    // reset rindex para maka iwas ug potential issues.
+    rIndex = undefined;
+}
+//popup function
+function showpopup() {
+        
+        let popup = document.getElementById("popup");
+        popup.classList.add("open-popup");
+        let username = localStorage.getItem("username");
+        document.getElementById("userpopup").textContent = username;
+        document.getElementById("headeruser").textContent = username;
+    
+    }
+    function closepopup() {
+        let popup = document.getElementById("popup");
+        popup.classList.remove("open-popup");
+       
+     // clear ang username if dika ganahan mag sige balik popup each reload sa page
+     //localStorage.removeItem('username');
+    }
+
+    // purpose of this is para automatic mo set si  showpopup() once ma open ang page
+    document.addEventListener("DOMContentLoaded", function () {
+        showpopup();
+    });
+</script>
+</body>
+</html>

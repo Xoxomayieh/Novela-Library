@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Genre</title>
+    <link rel="stylesheet" href="hanastyle1.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <img src="https://img.freepik.com/premium-vector/ancient-book-logo_960911-1925.jpg?w=740" class="logo">
+            <a href="home.html" class="library-title">NOVELA  LIBRARY</a>
+            <ul>
+                <li>
+                    <input type="text" id="search" placeholder="Search...">
+                    <button type="button" onclick="searchBooks()">Search</button>
+                </li>
+                <li><a href="home.html" class="active">HOME</a></li>
+                <li><a href="books.html" class="active">BOOKS</a></li>
+                <li><a href="about.html" class="active">ABOUT</a></li>
+                <li><a href="modal.html" class="active">PORTAL</a></li>
+                <li><a href="contact.html" class="active">CONTACTS</a></li>
+            </ul>
+        </div>
+        <div class="content">
+            <h1 style="margin-bottom: 40px;">Featured Books</h1>
+            <div class="our-favorites">
+                <div class="book-item">
+                    <img src="https://files.readanybook.online/515434/files/the-perks-of-being-a-wallflower.jpg" alt="The Perks of Being a Wallflower">
+                    <div class="book-info">
+                        <a href="https://www.readanybook.online/ebook/the-perks-of-being-a-wallflower-565337" target="_blank">The Perks of Being a Wallflower</a>
+                    </div>
+                </div>
+                <div class="book-item">
+                    <img src="https://files.readanybook.online/1185210/files/happily-never-after.jpg" alt="Happily Never After">
+                    <div class="book-info">
+                        <a href="https://www.readanybook.online/ebook/happily-never-after-765625" target="_blank">Happily Never After</a>
+                        
+                    </div>
+                </div>
+                <div class="book-item">
+                    <img src="https://files.readanybook.online/515395/files/it.jpg" alt="IT">
+                    <div class="book-info">
+                        <a href="https://www.readanybook.online/ebook/it-book-565296" target="_blank">IT by Stephen King</a>
+                      
+                    </div>
+                </div>
+                <div class="book-item">
+                    <img src="https://www.gutenberg.org/cache/epub/35/pg35.cover.medium.jpg" alt="The War of the Worlds">
+                    <div class="book-info">
+                        <a href="https://www.gutenberg.org/ebooks/35" target="_blank">The War of the Worlds by H.G. Wells</a>
+                       
+                    </div>
+                </div>
+                <div class="book-item">
+                    <img src="https://files.readanybook.online/1015415/files/it-ends-with-us.jpg" alt="It Ends With Us">
+                    <div class="book-info">
+                        <a href="https://www.readanybook.online/ebook/it-ends-with-us-565441" target="_blank">It Ends With Us by Colleen Hoover</a>
+                        
+                    </div>
+                </div>
+                <div class="book-item">
+                    <img src="https://files.readanybook.online/1185114/files/it-starts-with-us.jpg" alt="It Starts With Us">
+                    <div class="book-info">
+                        <a href="https://www.readanybook.online/ebook/it-starts-with-us-765604" target="_blank">It Starts With Us</a>
+                       
+                    </div>
+                </div>
+                <div class="book-item">
+                    <img src="https://files.readanybook.online/1185127/files/ugly-love.jpg" alt="Ugly Love">
+                    <div class="book-info">
+                        <a href="https://www.readanybook.online/ebook/ugly-love-765610" target="_blank">Ugly Love</a>
+                    </div>
+                </div>
+                <div class="book-item">
+                    <img src="https://files.readanybook.online/786289/files/ps-i-still-love-you.jpg" alt="P.S. I Still Love You">
+                    <div class="book-info">
+                        <a href="https://www.readanybook.online/ebook/ps-i-still-love-you-3-565932" target="_blank">P.S. I Still Love You</a>
+                    </div>
+                </div>
+                <div class="book-item">
+                    <img src="https://files.readanybook.online/515534/files/twilight.jpg" alt="Book Image">
+                    <div class="book-info">
+                        <a href="https://www.readanybook.online/ebook/twilight-565441" target="_blank">Twilight</a>
+                    </div>
+                </div>
+                <div class="book-item">
+                    <img src="https://files.readanybook.online/1032343/files/the-hunger-games-trilogy.jpg" alt="The Hunger Games Trilogy">
+                    <div class="book-info">
+                        <a href="https://www.readanybook.online/ebook/the-hunger-games-trilogy-605360" target="_blank">The Hunger Games Trilogy</a>
+                    </div>
+                </div>
+               
+            </div>
+        </div>
+        
+        
+        
+    
+        <div class="content">
+            <h1 style="margin-bottom: 40px;">Book Genres</h1>
+            <div class="centered-content">
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('adventure-books')">
+                        <h2>Adventure</h2>
+                    </div>
+                    <div class="books-container" id="adventure-books">
+                        <div class="book-item">
+                            <img src="https://www.gutenberg.org/cache/epub/1661/pg1661.cover.medium.jpg" alt="The Adventures of Sherlock Holmes">
+                            <div class="book-info">
+                                <a href="https://www.gutenberg.org/ebooks/1661" target="_blank">The Adventures of Sherlock Holmes by Arthur Conan Doyle</a>
+                                <p>A collection of twelve short stories featuring Sherlock Holmes, the world's greatest detective.</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://www.gutenberg.org/cache/epub/1342/pg1342.cover.medium.jpg" alt="Pride and Prejudice">
+                            <div class="book-info">
+                                <a href="https://www.gutenberg.org/ebooks/1342" target="_blank">Pride and Prejudice by Jane Austen</a>
+                                <p>A romantic novel of manners that explores the issues of marriage, money, and love in early 19th century England.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('fanfiction-books')">
+                        <h2>Fanfiction</h2>
+                    </div>
+                    <div class="books-container" id="fanfiction-books">
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/1185210/files/happily-never-after.jpg" alt="Happily Never After">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/happily-never-after-765625" target="_blank">Happily Never After</a>
+                                <p>Two love sceptics agree to work together as professional wedding disruptors. But fate has more romantic plans in mind for them</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/1185127/files/ugly-love.jpg" alt="Ugly Love">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/ugly-love-765610" target="_blank">Ugly Love</a>
+                                <p>When Tate Collins meets airline pilot Miles Archer, she knows it isn’t love at first sight. They wouldn’t even go so far as to consider themselves friends.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('horror-books')">
+                        <h2>Horror</h2>
+                    </div>
+                    <div class="books-container" id="horror-books">
+                        <div class="book-item">
+                            <img src="https://www.gutenberg.org/cache/epub/84/pg84.cover.medium.jpg" alt="Frankenstein">
+                            <div class="book-info">
+                                <a href="https://www.gutenberg.org/ebooks/84" target="_blank">Frankenstein by Mary Shelley</a>
+                                <p>The tale of a scientist who creates a grotesque creature in an unorthodox scientific experiment.</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://www.gutenberg.org/cache/epub/42/pg42.cover.medium.jpg" alt="Dracula">
+                            <div class="book-info">
+                                <a href="https://www.gutenberg.org/ebooks/42" target="_blank">Dracula by Bram Stoker</a>
+                                <p>A Gothic horror novel introducing Count Dracula and establishing many conventions of subsequent vampire fantasy.</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/515395/files/it.jpg" alt="IT">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/it-book-565296" target="_blank">IT</a>
+                                <p>This is not a killer clown novel. Well, yeah it is. And thank you Uncle Stevie for ruining clowns- although to be quite honest I don't really blame you, I blame Tim</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('mystery-books')">
+                        <h2>Mystery</h2>
+                    </div>
+                    <div class="books-container" id="mystery-books">
+                        <div class="book-item">
+                            <img src="https://www.gutenberg.org/cache/epub/2852/pg2852.cover.medium.jpg" alt="The Moonstone">
+                            <div class="book-info">
+                                <a href="https://www.gutenberg.org/ebooks/2852" target="_blank">The Moonstone by Wilkie Collins</a>
+                                <p>A classic British mystery novel, often considered the first detective novel in the English language.</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://www.gutenberg.org/cache/epub/1661/pg1661.cover.medium.jpg" alt="The Adventures of Sherlock Holmes">
+                            <div class="book-info">
+                                <a href="https://www.gutenberg.org/ebooks/1661" target="_blank">The Adventures of Sherlock Holmes by Arthur Conan Doyle</a>
+                                <p>A collection of twelve short stories featuring Sherlock Holmes, the world's greatest detective.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('paranormal-books')">
+                        <h2>Paranormal</h2>
+                    </div>
+                    <div class="books-container" id="paranormal-books">
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/1184547/files/the-institute.jpg" alt="Book Image">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/the-institute-765198" target="_blank">The Institute</a>
+                                <p>Not the Stephen King of my youth. Not event the Stephen King that wrote 11/22/63 just a handful of years ago or the Bill Hodges books, which were on the better side of decent.</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/515763/files/the-tenement.jpg" alt="The Tenement">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/the-tenement-565688" target="_blank">The Tenement</a>
+                                <p>The residents of the local low income housing building are planning a block party. But when the building loner makes friends with an ancient evil, will the locals be sober enough to notice the world ending around them? .</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('sciencefiction-books')">
+                        <h2>Science Fiction</h2>
+                    </div>
+                    <div class="books-container" id="sciencefiction-books">
+                        <div class="book-item">
+                            <img src="https://www.gutenberg.org/cache/epub/35/pg35.cover.medium.jpg" alt="The War of the Worlds">
+                            <div class="book-info">
+                                <a href="https://www.gutenberg.org/ebooks/35" target="_blank">The War of the Worlds by H.G. Wells</a>
+                                <p>A science fiction novel about an alien invasion of Earth by Martians.</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://www.gutenberg.org/cache/epub/36/pg36.cover.medium.jpg" alt="The Time Machine">
+                            <div class="book-info">
+                                <a href="https://www.gutenberg.org/ebooks/36" target="_blank">The Time Machine by H.G. Wells</a>
+                                <p>A science fiction novel that introduced the concept of time travel using a vehicle or device.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('thriller-books')">
+                        <h2>Thriller</h2>
+                    </div>
+                    <div class="books-container" id="thriller-books">
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/786365/files/meg.jpg" alt="MEG">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/meg-565947" target="_blank">MEG</a>
+                                <p>Yes it's predictable and cliched, but it is still a fun read. There is enough blood and guts for adventure and horror fans and enough real science to snag the more nerdy among us.</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/1184984/files/the-shadows.jpg" alt="The Shadows">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/the-shadows-765596" target="_blank">The Shadows</a>
+                                <p>This was so much better than The Whisper Man, in my opinion. I really liked the main characters and it was more fast-paced.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('humor-books')">
+                        <h2>Humor</h2>
+                    </div>
+                    <div class="books-container" id="humor-books">
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/515275/files/lets-pretend-this-never-happened-a-mostly-true-memoir.jpg" alt="Let's Pretend This Never Happened: a Mostly True Memoir">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/lets-pretend-this-never-happened-a-mostly-true-memoir-565175" target="_blank">Let's Pretend This Never Happened: a Mostly True Memoir</a>
+                                <p>This book is totally true, except for the parts that aren’t. It’s basically like Little House on the Prairie but with more cursing. And I know, you’re thinking, “But Little House on the Prairie was totally true!” and no, I’m sorry, but it wasn’t..</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/515679/files/aimless-love-new-and-selected-poems.jpg" alt="Aimless Love: New And Selected Poems">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/aimless-love-new-and-selected-poems-565602" target="_blank">Aimless Love: New And Selected Poems</a>
+                                <p>I'm glad all the poems selected from previous collections were placed before the new ones, as I reacquainted myself with old friends before discovering new ones. I love Billy Collins.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('new-books')">
+                        <h2>New Adult</h2>
+                    </div>
+                    <div class="books-container" id="new-books">
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/786289/files/ps-i-still-love-you.jpg" alt="P.S. I Still Love You">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/ps-i-still-love-you-3-565932" target="_blank">P.S. I Still Love You</a>
+                                <p>I really enjoyed this! I gave "To All The Boys I've Loved Before" a 3.5 but this one I'm giving a 4 out of 5 to.</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/786209/files/thirteen-reasons-why.jpg" alt="Thirteen (13) Reasons Why">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/thirteen-13-reasons-why-565922" target="_blank">Thirteen (13) Reasons Why</a>
+                                <p>Thirteen Reasons Why is a pretty controversial book and you can easily see why. It is my general belief that the world nowadays had got a bit oversensitive, but this is not one of those cases. </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('poetry-books')">
+                        <h2>Poetry</h2>
+                    </div>
+                    <div class="books-container" id="poetry-books">
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/515655/files/the-world-will-follow-joy-turning-madness-into-flowers-new-poems.jpg" alt="The World Will Follow Joy: Turning Madness Into Flowers (New Poems)">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/the-world-will-follow-joy-turning-madness-into-flowers-new-poems-565575" target="_blank">The World Will Follow Joy: Turning Madness Into Flowers (New Poems)</a>
+                                <p> This collection of poems by Alice Walker was written with a one track in mind; I must say that while she writes (as per usual) with such eloquence and descriptive words, the collections of poetry leaves little or none for interpretation. </p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/515678/files/dog-songs.jpg" alt="Dog Songs">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/dog-songs-565601" target="_blank">Dog Songs</a>
+                                <p>Many of the poems involved the writer having conversations with one of her dogs, where she talks to the dog and gives voice to what she imagines it would say to her in return.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('short-books')">
+                        <h2>Short Story</h2>
+                    </div>
+                    <div class="books-container" id="short-books">
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/515595/files/diary-of-a-wimpy-kid.jpg" alt="Diary of a Wimpy Kid">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/diary-of-a-wimpy-kid-565506" target="_blank">Diary of a Wimpy Kid</a>
+                                <p>It is a book of fun!!! Children like it all over the world. WE LAUGH WITH GREG HEFFLEY!!! But the prob was that it wasnt in this site. OhOh! you'll love it. At least every child should read this GREAT BOOK!!!!.</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/515708/files/the-sun-trail.jpg" alt="The Sun Trail">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/the-sun-trail-565632" target="_blank">The Sun Trail</a>
+                                <p>The book I read is called ‘Warrior Cats: The sun trail’. The author of this book is Erin hunter. This book is fiction.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('werewolf-books')">
+                        <h2>Werewolf</h2>
+                    </div>
+                    <div class="books-container" id="werewolf-books">
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/1014880/files/twilight.jpg" alt="Twilight">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/twilight-587272" target="_blank">Twilight</a>
+                                <p>There was a tin cup affixed to a cutoff sprout but Tyler drank from his cupped hands then washed his face in the cold water.</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/515534/files/twilight.jpg" alt="Book Image">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/twilight-565441" target="_blank">Twilight</a>
+                                <p>Stephenie Meyer changed the cliché of a parasitic vampire into a wonderful god-like animal with her Twilight book. </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('Historical-books')">
+                        <h2>Historical Fiction</h2>
+                    </div>
+                    <div class="books-container" id="Historical-books">
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/1184734/files/the-fountains-of-silence.jpg" alt="The Fountains of Silence">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/the-fountains-of-silence-765363" target="_blank">The Fountains of Silence</a>
+                                <p>Known for being a cross over writer, Sepetys is quickly becoming a new favorite with a beautiful blend of YA, historical fiction, and an edge of mystery.</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/515800/files/the-kingmakers-daughter.jpg" alt="The Kingmaker's Daughter">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/the-kingmakers-daughter-565727" target="_blank">The Kingmaker's Daughter</a>
+                                <p>BMy lady mother goes first, a great heiress in her own right, and the wife of the greatest subject in the kingdom.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('non-books')">
+                        <h2>Non Fiction</h2>
+                    </div>
+                    <div class="books-container" id="non-books">
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/786458/files/boy-erased-a-memoir.jpg" alt="Boy Erased: a Memoir">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/boy-erased-a-memoir-565975" target="_blank">Boy Erased: a Memoir</a>
+                                <p>I will agree that the book does drag a bit in the middle, and that it could come across as florid to those unfamiliar with the Bible and literature (I personally loved the many allusions), but I thought Conley's back-and-forth structure of "life before" and "life after" being unwillingly outed was a perfect intertwining of both subtle and obvious abuse. </p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/1185196/files/the-36-hour-day.jpg" alt="The 36-Hour Day">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/the-36-hour-day-765620" target="_blank">The 36-Hour Day</a>
+                                <p>Fight Dementia! The 36-Hour Day : A Family Guide to Caring for People Who Have Alzheimer Disease, Other Dementias, and Memory Loss</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('lgbtq-books')">
+                        <h2>LGBTQ+</h2>
+                    </div>
+                    <div class="books-container" id="lgbtq-books">
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/1002646/files/the-song-of-achilles.jpg" alt="The Song of Achilles">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/the-song-of-achilles-574433" target="_blank">The Song of Achilles</a>
+                                <p>As we drew closer we saw why. It was thick with people, jostling impatiently, craning their necks towards us. And the sound: at first it seemed to come from the waves, or the ship as it cut them, a rushing roar.</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/786286/files/simon-vs-the-homo-sapiens-agenda.jpg" alt="Book Image">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/simon-vs-the-homo-sapiens-agenda-565930" target="_blank">Simon Vs. the Homo Sapiens Agenda</a>
+                                <p>well, i'm so fucking mad at myself for not picking up this sooner. this is what young adult contemporary romance SHOULD be.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('romance-books')">
+                        <h2>Romance</h2>
+                    </div>
+                    <div class="books-container" id="romance-books">
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/1015415/files/it-ends-with-us.jpg" alt="It Ends With Us">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/it-ends-with-us-587823" target="_blank">It Ends With Us</a>
+                                <p>I’m almost finished with it. There aren’t very many more entries.     I pick up the journal and place it on the pillow beside me. “I’m not going to read you,” I whisper.     </p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/1185114/files/it-starts-with-us.jpg" alt="It Starts With Us">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/it-starts-with-us-765604" target="_blank">It Starts With Us</a>
+                                <p>Before It Ends with Us, it started with Atlas. Colleen Hoover tells fan favorite Atlas’s side of the story and shares what comes next in this long-anticipated sequel to the “glorious and touching” (USA TODAY) #1 New York Times bestseller It Ends with Us.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="genre-container">
+                    <div class="genre-box" onclick="toggleBooks('teen-books')">
+                        <h2>Teen Fiction</h2>
+                    </div>
+                    <div class="books-container" id="teen-books">
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/1032343/files/the-hunger-games-trilogy.jpg" alt="The Hunger Games Trilogy">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/the-hunger-games-trilogy-605360" target="_blank">The Hunger Games Trilogy</a>
+                                <p>The situation happens in the post-apocalyptic world where North America has decreased due to the increase of level of World Ocean; there is only the state of Panem, consisting of the capital - the Capitol and twelve districts on the mainland</p>
+                            </div>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://files.readanybook.online/515434/files/the-perks-of-being-a-wallflower.jpg" alt="The Perks of Being a Wallflower">
+                            <div class="book-info">
+                                <a href="https://www.readanybook.online/ebook/the-perks-of-being-a-wallflower-565337" target="_blank">The Perks of Being a Wallflower</a>
+                                <p>Everyone between the ages of 14 and 18 should read this book. I related to it more than I let myself believe</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleBooks(id) {
+            var container = document.getElementById(id);
+            if (container.classList.contains('show')) {
+                container.classList.remove('show');
+                setTimeout(function() {
+                    container.style.display = 'none';
+                }, 50); // Match this value with your CSS transition duration
+            } else {
+                container.style.display = 'block';
+                setTimeout(function() {
+                    container.classList.add('show');
+                }, 10); // Small delay to ensure the display block is set before adding the class
+            }
+        }
+        function searchBooks() {
+            const searchQuery = document.getElementById('search').value.toLowerCase();
+            const bookItems = document.querySelectorAll('.book-item');
+            
+            bookItems.forEach(bookItem => {
+                const bookTitle = bookItem.querySelector('.book-info a').textContent.toLowerCase();
+                if (bookTitle.includes(searchQuery)) {
+                    bookItem.style.display = '';
+                } else {
+                    bookItem.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
